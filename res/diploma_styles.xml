@@ -1,0 +1,369 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Properties>
+	<Sections>
+		<Section order="1">
+			<SectionProperties>
+				<Property name="start_type">NEW_PAGE</Property>
+				<Property name="left_margin">3 см</Property>
+				<Property name="right_margin">1 см</Property>
+				<Property name="top_margin">2 см</Property>
+				<Property name="bottom_margin">2 см</Property>
+				<Property name="header_distance">36.0</Property>
+				<Property name="footer_distance">36.0</Property>
+				<Property name="page_height">29.7 см</Property>
+				<Property name="page_width">21 см</Property>
+				<Property name="different_first_page_header_footer">True</Property>
+				<Property name="odd_and_even_pages_header_footer">False</Property>
+			</SectionProperties>
+		</Section>
+	</Sections>
+	<Styles>
+		<Style name="Normal">
+			<StyleProperties>
+				<Property name="alignment">JUSTIFY</Property>
+				<Property name="line_spacing">1.5</Property>
+				<Property name="first_line_indent">1.25 см</Property>
+				<Property name="left_indent">0 см</Property>
+				<Property name="right_indent">0 см</Property>
+				<Property name="page_break_before">False</Property>
+				<Property name="space_before">0 пт</Property>
+				<Property name="space_after">0 пт</Property>
+				<Property name="keep_together">False</Property>
+				<Property name="keep_with_next">False</Property>
+				<Property name="widow_control">True</Property>
+				<Property name="size">14.0</Property>
+				<Property name="font_name">Times New Roman</Property>
+				<Property name="color">000000</Property>
+				<Property name="bold">False</Property>
+				<Property name="strike">False</Property>
+				<Property name="double_strike">False</Property>
+				<!-- <Property name="underline">False</Property> -->
+				<Property name="italic">False</Property>
+				<Property name="subscript">False</Property>
+				<Property name="superscript">False</Property>
+				<Property name="highlight_color">None</Property>
+				<Property name="all_caps">False</Property>
+				<Property name="hidden">False</Property>
+				<Property name="emboss">False</Property>
+				<Property name="complex_script">False</Property>
+				<Property name="math">False</Property>
+				<Property name="imprint">False</Property>
+				<Property name="outline">False</Property>
+			</StyleProperties>
+		</Style>
+		<Style name="Heading 1">
+			<StyleProperties>
+				<Property name="alignment">CENTER</Property>
+				<Property name="line_spacing">1.5</Property>
+				<Property name="first_line_indent">0 см</Property>
+				<Property name="left_indent">0 см</Property>
+				<Property name="right_indent">0 см</Property>
+				<!-- <Property name="page_break_before">True</Property> -->
+				<Property name="space_before">0 пт</Property>
+				<Property name="space_after">10.0 пт</Property>
+				<!-- <Property name="keep_together">True</Property>
+				<Property name="keep_with_next">True</Property>
+				<Property name="widow_control">True</Property> -->
+				<Property name="size">16.0</Property>
+				<Property name="font_name">Times New Roman</Property>
+				<Property name="color">000000</Property>
+				<Property name="bold">True</Property>
+				<Property name="strike">False</Property>
+				<Property name="double_strike">False</Property>
+				<Property name="underline">False</Property>
+				<Property name="italic">False</Property>
+				<Property name="subscript">False</Property>
+				<Property name="superscript">False</Property>
+				<Property name="highlight_color">None</Property>
+				<!-- <Property name="all_caps">True</Property> -->
+				<Property name="hidden">False</Property>
+				<Property name="emboss">False</Property>
+				<Property name="complex_script">False</Property>
+				<Property name="math">False</Property>
+				<Property name="imprint">False</Property>
+				<Property name="outline">False</Property>
+			</StyleProperties>
+		</Style>
+		<Style name="Heading 2">
+			<StyleProperties>
+				<Property name="alignment">CENTER</Property>
+				<Property name="line_spacing">1.5</Property>
+				<Property name="first_line_indent">0</Property>
+				<Property name="left_indent">0</Property>
+				<Property name="right_indent">0</Property>
+				<!-- <Property name="page_break_before">False</Property> -->
+				<Property name="space_before">15.0 пт</Property>
+				<Property name="space_after">10.0 пт</Property>
+				<!-- <Property name="keep_together">True</Property>
+				<Property name="keep_with_next">True</Property>
+				<Property name="widow_control">True</Property> -->
+				<Property name="size">14.0</Property>
+				<Property name="font_name">Times New Roman</Property>
+				<Property name="color">000000</Property>
+				<Property name="bold">True</Property>
+				<Property name="strike">False</Property>
+				<Property name="double_strike">False</Property>
+				<Property name="underline">False</Property>
+				<Property name="italic">False</Property>
+				<Property name="subscript">False</Property>
+				<Property name="superscript">False</Property>
+				<Property name="highlight_color">None</Property>
+				<Property name="all_caps">False</Property>
+				<Property name="hidden">False</Property>
+				<Property name="emboss">False</Property>
+				<Property name="complex_script">False</Property>
+				<Property name="math">False</Property>
+				<Property name="imprint">False</Property>
+				<Property name="outline">False</Property>
+			</StyleProperties>
+		</Style>
+		<Style name="Heading 3">
+			<StyleProperties>
+				<Property name="alignment">JUSTIFY</Property>
+				<Property name="line_spacing">1.5</Property>
+				<Property name="first_line_indent">0 см</Property>
+				<Property name="left_indent">0</Property>
+				<Property name="right_indent">0</Property>
+				<!-- <Property name="page_break_before">False</Property> -->
+				<Property name="space_before">15 пт</Property>
+				<Property name="space_after">10 пт</Property>
+				<!-- <Property name="keep_together">True</Property>
+				<Property name="keep_with_next">True</Property>
+				<Property name="widow_control">True</Property> -->
+				<Property name="size">14.0</Property>
+				<Property name="font_name">Times New Roman</Property>
+				<Property name="color">000000</Property>
+				<Property name="bold">True</Property>
+				<Property name="strike">False</Property>
+				<Property name="double_strike">False</Property>
+				<Property name="underline">False</Property>
+				<Property name="italic">True</Property>
+				<Property name="subscript">False</Property>
+				<Property name="superscript">False</Property>
+				<Property name="highlight_color">None</Property>
+				<Property name="all_caps">False</Property>
+				<Property name="hidden">False</Property>
+				<Property name="emboss">False</Property>
+				<Property name="complex_script">False</Property>
+				<Property name="math">False</Property>
+				<Property name="imprint">False</Property>
+				<Property name="outline">False</Property>
+			</StyleProperties>
+		</Style>
+		<Style name="Code Listing">
+			<StyleProperties>
+				<Property name="alignment">LEFT</Property>
+				<Property name="line_spacing">1.0</Property>
+				<Property name="first_line_indent">1.25 см</Property>
+				<Property name="left_indent">0 см</Property>
+				<Property name="right_indent">0 см</Property>
+				<Property name="page_break_before">False</Property>
+				<Property name="space_before">0 пт</Property>
+				<Property name="space_after">0 пт</Property>
+				<Property name="keep_together">True</Property>
+				<Property name="keep_with_next">True</Property>
+				<Property name="widow_control">True</Property>
+				<Property name="size">14.0</Property>
+				<Property name="font_name">Consolas</Property>
+				<Property name="color">000000</Property>
+				<Property name="bold">False</Property>
+				<Property name="strike">False</Property>
+				<Property name="double_strike">False</Property>
+				<Property name="underline">False</Property>
+				<Property name="italic">False</Property>
+				<Property name="subscript">False</Property>
+				<Property name="superscript">False</Property>
+				<Property name="highlight_color">None</Property>
+				<Property name="all_caps">False</Property>
+				<Property name="hidden">False</Property>
+				<Property name="emboss">False</Property>
+				<Property name="complex_script">False</Property>
+				<Property name="math">False</Property>
+				<Property name="imprint">False</Property>
+				<Property name="outline">False</Property>
+			</StyleProperties>
+		</Style>
+		<Style name="List Paragraph">
+			<StyleProperties>
+				<Property name="alignment">JUSTIFY</Property>
+				<Property name="line_spacing">1.5</Property>
+				<Property name="first_line_indent">-0.63 см</Property>
+				<Property name="left_indent">1.25 см</Property>
+				<Property name="right_indent">0 см</Property>
+				<Property name="page_break_before">False</Property>
+				<Property name="space_before">0 пт</Property>
+				<Property name="space_after">0 пт</Property>
+				<Property name="keep_together">False</Property>
+				<Property name="keep_with_next">False</Property>
+				<Property name="widow_control">True</Property>
+				<Property name="size">14.0</Property>
+				<Property name="font_name">Times New Roman</Property>
+				<Property name="color">000000</Property>
+				<Property name="bold">False</Property>
+				<Property name="strike">False</Property>
+				<Property name="double_strike">False</Property>
+				<Property name="underline">False</Property>
+				<Property name="italic">False</Property>
+				<Property name="subscript">False</Property>
+				<Property name="superscript">False</Property>
+				<Property name="highlight_color">None</Property>
+				<Property name="all_caps">False</Property>
+				<Property name="hidden">False</Property>
+				<Property name="emboss">False</Property>
+				<Property name="complex_script">False</Property>
+				<Property name="math">False</Property>
+				<Property name="imprint">False</Property>
+				<Property name="outline">False</Property>
+			</StyleProperties>
+		</Style>
+		<Style name="Figure Caption">
+			<StyleProperties>
+				<Property name="alignment">CENTER</Property>
+				<Property name="line_spacing">1.5</Property>
+				<Property name="first_line_indent">0 см</Property>
+				<Property name="left_indent">0 см</Property>
+				<Property name="right_indent">0 см</Property>
+				<Property name="page_break_before">False</Property>
+				<Property name="space_before">0 пт</Property>
+				<Property name="space_after">10 пт</Property>
+				<Property name="keep_together">False</Property>
+				<Property name="keep_with_next">False</Property>
+				<Property name="widow_control">True</Property>
+				<Property name="size">14.0</Property>
+				<Property name="font_name">Times New Roman</Property>
+				<Property name="color">000000</Property>
+				<Property name="bold">False</Property>
+				<Property name="strike">False</Property>
+				<Property name="double_strike">False</Property>
+				<Property name="underline">False</Property>
+				<Property name="italic">False</Property>
+				<Property name="subscript">False</Property>
+				<Property name="superscript">False</Property>
+				<Property name="highlight_color">None</Property>
+				<Property name="all_caps">False</Property>
+				<Property name="hidden">False</Property>
+				<Property name="emboss">False</Property>
+				<Property name="complex_script">False</Property>
+				<Property name="math">False</Property>
+				<Property name="imprint">False</Property>
+				<Property name="outline">False</Property>
+			</StyleProperties>
+		</Style>
+		<Style name="Table Caption">
+			<StyleProperties>
+				<Property name="alignment">LEFT</Property>
+				<Property name="line_spacing">1.5</Property>
+				<Property name="first_line_indent">0 см</Property>
+				<Property name="left_indent">0 см</Property>
+				<Property name="right_indent">0 см</Property>
+				<Property name="page_break_before">False</Property>
+				<Property name="space_before">10 пт</Property>
+				<Property name="space_after">0 пт</Property>
+				<Property name="keep_together">False</Property>
+				<Property name="keep_with_next">True</Property>
+				<Property name="widow_control">True</Property>
+				<Property name="size">14.0</Property>
+				<Property name="font_name">Times New Roman</Property>
+				<Property name="color">000000</Property>
+				<Property name="bold">False</Property>
+				<Property name="strike">False</Property>
+				<Property name="double_strike">False</Property>
+				<Property name="underline">False</Property>
+				<Property name="italic">False</Property>
+				<Property name="subscript">False</Property>
+				<Property name="superscript">False</Property>
+				<Property name="highlight_color">None</Property>
+				<Property name="all_caps">False</Property>
+				<Property name="hidden">False</Property>
+				<Property name="emboss">False</Property>
+				<Property name="complex_script">False</Property>
+				<Property name="math">False</Property>
+				<Property name="imprint">False</Property>
+				<Property name="outline">False</Property>
+			</StyleProperties>
+		</Style>
+		<Style name="Figure Paragraph">
+			<StyleProperties>
+				<Property name="alignment">CENTER</Property>
+				<Property name="line_spacing">1.5</Property>
+				<Property name="first_line_indent">0 см</Property>
+				<Property name="left_indent">0 см</Property>
+				<Property name="right_indent">0 см</Property>
+				<Property name="page_break_before">False</Property>
+				<Property name="space_before">10 пт</Property>
+				<Property name="space_after">0 пт</Property>
+				<Property name="keep_together">False</Property>
+				<Property name="keep_with_next">True</Property>
+				<Property name="widow_control">True</Property>
+				<Property name="height">5-20 см</Property>
+				<Property name="width">5-20 см</Property>
+			</StyleProperties>
+		</Style>
+		<Style name="References">
+			<StyleProperties>
+				<Property name="alignment">JUSTIFY</Property>
+				<Property name="line_spacing">1.5</Property>
+				<Property name="first_line_indent">-0.63 см</Property>
+				<Property name="left_indent">0 см</Property>
+				<Property name="right_indent">0 см</Property>
+				<Property name="page_break_before">False</Property>
+				<Property name="space_before">0 пт</Property>
+				<Property name="space_after">0 пт</Property>
+				<Property name="keep_together">False</Property>
+				<Property name="keep_with_next">False</Property>
+				<Property name="widow_control">True</Property>
+				<Property name="size">14.0</Property>
+				<Property name="font_name">Times New Roman</Property>
+				<Property name="color">000000</Property>
+				<Property name="bold">False</Property>
+				<Property name="strike">False</Property>
+				<Property name="double_strike">False</Property>
+				<Property name="underline">False</Property>
+				<Property name="italic">False</Property>
+				<Property name="subscript">False</Property>
+				<Property name="superscript">False</Property>
+				<Property name="highlight_color">None</Property>
+				<Property name="all_caps">False</Property>
+				<Property name="hidden">False</Property>
+				<Property name="emboss">False</Property>
+				<Property name="complex_script">False</Property>
+				<Property name="math">False</Property>
+				<Property name="imprint">False</Property>
+				<Property name="outline">False</Property>
+			</StyleProperties>
+		</Style>
+		<Style name="Table Aftertext">
+			<StyleProperties>
+				<Property name="alignment">JUSTIFY</Property>
+				<Property name="line_spacing">1.5</Property>
+				<Property name="first_line_indent">1.25 см</Property>
+				<Property name="left_indent">0 см</Property>
+				<Property name="right_indent">0 см</Property>
+				<Property name="page_break_before">False</Property>
+				<Property name="space_before">10 пт</Property>
+				<Property name="space_after">0 пт</Property>
+				<Property name="keep_together">False</Property>
+				<Property name="keep_with_next">False</Property>
+				<Property name="widow_control">True</Property>
+				<Property name="size">14.0</Property>
+				<Property name="font_name">Times New Roman</Property>
+				<Property name="color">000000</Property>
+				<Property name="bold">False</Property>
+				<Property name="strike">False</Property>
+				<Property name="double_strike">False</Property>
+				<!-- <Property name="underline">False</Property> -->
+				<Property name="italic">False</Property>
+				<Property name="subscript">False</Property>
+				<Property name="superscript">False</Property>
+				<Property name="highlight_color">None</Property>
+				<Property name="all_caps">False</Property>
+				<Property name="hidden">False</Property>
+				<Property name="emboss">False</Property>
+				<Property name="complex_script">False</Property>
+				<Property name="math">False</Property>
+				<Property name="imprint">False</Property>
+				<Property name="outline">False</Property>
+			</StyleProperties>
+		</Style>
+	</Styles>
+</Properties>

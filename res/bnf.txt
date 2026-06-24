@@ -1,0 +1,146 @@
+<digit> ::= "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
+<number> ::= <digit> | <digit> <number>
+
+<upper_ru> ::= "А" | "Б" | "В" | "Г" | "Д" | "Е" | "Ё" | "Ж" | "З" | "И" | "Й" | "К" | "Л" | "М" | "Н" | "О" | "П" | "Р" | "С" | "Т" | "У" | "Ф" | "Х" | "Ц" | "Ч" | "Ш" | "Щ" | "Ъ" | "Ы" | "Ь" | "Э" | "Ю" | "Я"
+<upper_en> ::= "A" | "B" | "C" | "D" | "E" | "F" | "G" | "H" | "I" | "J" | "K" | "L" | "M" | "N" | "O" | "P" | "Q" | "R" | "S" | "T" | "U" | "V" | "W" | "X" | "Y" | "Z"
+
+<sep> ::= " "
+<dot> ::= "."
+<dash> ::= "–"
+<comma> ::= ","
+
+<upper_word_char> ::= <upper_ru> | <upper_en> | <digit> | "-" | "(" | ")" | "«" | "»"
+<upper_word> ::= <upper_word_char> | <upper_word_char> <upper_word>
+<upper_text> ::= <upper_word> | <upper_word> <sep> <upper_text>
+
+<lower_ru> ::= "а" | "б" | "в" | "г" | "д" | "е" | "ё" | "ж" | "з" | "и" | "й" | "к" | "л" | "м" | "н" | "о" | "п" | "р" | "с" | "т" | "у" | "ф" | "х" | "ц" | "ч" | "ш" | "щ" | "ъ" | "ы" | "ь" | "э" | "ю" | "я"
+<lower_en> ::= "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j" | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t" | "u" | "v" | "w" | "x" | "y" | "z"
+<ru_letter> ::= <upper_ru> | <lower_ru>
+<en_letter> ::= <upper_en> | <lower_en>
+<letter> ::= <ru_letter> | <en_letter>
+<upper_letter> ::= <upper_ru> | <upper_en>
+<word_char> ::= <letter> | <digit> | "-" | "(" | ")" | "«" | "»"
+<word> ::= <word_char> | <word_char> <word>
+<text> ::= <word> | <word> <sep> <text>
+<text_cap> ::= <upper_letter> <text>
+
+<paragraph_char> ::= <word_char> | "." | "," | ":" | ";" | "!" | "?" | "–" | "—" | "−" | "/" | "'" | "№" | "%" | "+" | "="
+<paragraph_word> ::= <paragraph_char> | <paragraph_char> <paragraph_word>
+<paragraph_text> ::= <paragraph_word> | <paragraph_word> <sep> <paragraph_text>
+
+<hyphen> ::= "-" | "–" | "—" | "−"
+<slash> ::= "/"
+<colon> ::= ":"
+<numero> ::= "№"
+<apostrophe> ::= "'"
+<double_slash> ::= "//"
+
+<ref_word_char> ::= <letter> | <digit> | "-" | "–" | "—" | "−" | "(" | ")" | "«" | "»" | "," | "." | ":" | "'" | "|" | "/" | "&" | "_" | "?" | "=" | "%"
+<ref_word> ::= <ref_word_char> | <ref_word_char> <ref_word>
+<ref_cap_word> ::= <upper_letter> | <upper_letter> <ref_word>
+<ref_text> ::= <ref_word> | <ref_word> <sep> <ref_text>
+<ref_text_cap> ::= <ref_cap_word> | <ref_cap_word> <sep> <ref_text>
+
+<ru_initials> ::= <upper_ru> <dot> <upper_ru> <dot>
+<en_initials> ::= <upper_en> <dot>
+
+<ru_author> ::= <word> <sep> <ru_initials>
+<en_author> ::= <word> <sep> <en_initials>
+<en_author_comma> ::= <word> <comma> <sep> <en_initials>
+<corporate_author> ::= <ref_text_cap> <dot>
+
+<ru_author_entry> ::= <ru_author> | <corporate_author>
+<en_author_entry> ::= <en_author> | <en_author_comma> | <corporate_author>
+<ru_authors_list> ::= <ru_author_entry> | <ru_author_entry> <comma> <sep> <ru_authors_list>
+<en_authors_list> ::= <en_author_entry> | <en_author_entry> <comma> <sep> <en_authors_list>
+
+<year> ::= <digit> <digit> <digit> <digit>
+<pages_range> ::= <number> | <number> <hyphen> <number>
+
+<ru_pages> ::= "С" <dot> <sep> <pages_range>
+<en_pages> ::= "P" <dot> <sep> <pages_range>
+
+<ru_volume> ::= "Том" <dot> <sep> <number>
+<en_volume> ::= "Vol" <dot> <sep> <number>
+<ru_volume_optional> ::= "" | <ru_volume> <dot> <sep>
+<en_volume_optional> ::= "" | <en_volume> <dot> <sep>
+
+<ru_number> ::= <numero> <number>
+<en_number> ::= "No" <dot> <sep> <number>
+<ru_number_optional> ::= "" | <ru_number> <dot> <sep>
+<en_number_optional> ::= "" | <en_number> <dot> <sep>
+
+<ru_edition> ::= <number> "-e" <sep> "изд" <dot>
+<en_edition> ::= "E" <dot> <sep> <number>
+<ru_edition_optional> ::= "" | <ru_edition> <sep>
+<en_edition_optional> ::= "" | <en_edition> <dot> <sep>
+
+<ru_journal_details> ::= <ru_edition_optional> <ru_volume_optional> <ru_number_optional>
+<en_journal_details> ::= <en_edition_optional> <en_volume_optional> <en_number_optional>
+
+<ref_sentence> ::= <ref_text> <dot>
+<ref_sentences> ::= <ref_sentence> | <ref_sentence> <sep> <ref_sentences>
+
+<source_segment> ::= <ref_text_cap> <dot> <sep>
+<source_segments> ::= <source_segment> | <source_segment> <source_segments>
+
+<url_char> ::= <letter> | <digit> | ":" | "/" | "." | "-" | "_" | "?" | "=" | "&" | "%"
+<url> ::= <url_char> | <url_char> <url>
+
+<date> ::= <digit> <digit> <dot> <digit> <digit> <dot> <year>
+<web_access_date> ::= "(дата обращения" <sep> <date> ")"
+
+<ru_journal_article> ::= <ru_authors_list> <sep> <ref_text_cap> <sep> <double_slash> <sep> <ref_text_cap> <dot> <sep> <year> <dot> <sep> <ru_journal_details> <ru_pages> <dot>
+<en_journal_article> ::= <en_authors_list> <sep> <ref_text_cap> <sep> <double_slash> <sep> <ref_text_cap> <dot> <sep> <year> <dot> <sep> <en_journal_details> <en_pages> <dot>
+
+<ru_conference_article> ::= <ru_authors_list> <sep> <ref_text_cap> <sep> <double_slash> <sep> <source_segments> <year> <dot> <sep> <ru_pages> <dot>
+<en_conference_article> ::= <en_authors_list> <sep> <ref_text_cap> <sep> <double_slash> <sep> <source_segments> <year> <dot> <sep> <en_pages> <dot>
+
+<en_book> ::= <en_author_comma> <sep> <ref_text_cap> <dot> <sep> <double_slash> <sep> <source_segments> <year> <dot>
+<ru_electronic_manual> ::= <ru_authors_list> <sep> <ref_text_cap> <sep> <double_slash> <sep> "[Электронный ресурс]:" <sep> <ref_sentences>
+<web_resource> ::= <ref_text_cap> <sep> <double_slash> <sep> <ref_text_cap> <dot> <sep> "[Электронный ресурс]" <dot> <sep> "Режим доступа:" <sep> <url> <sep> <web_access_date> <dot>
+
+<reference> ::= <ru_journal_article> | <en_journal_article> | <ru_conference_article> | <en_conference_article> | <en_book> | <ru_electronic_manual> | <web_resource>
+<style_reference> ::= "@style:references"
+<reference_item> ::= <reference> <style_reference>
+<references_scope_start_item> ::= "СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ" <style_heading1>
+<references_scope_content_item> ::= <reference_item>
+
+<h1_const> ::= "ВВЕДЕНИЕ" | "ЗАКЛЮЧЕНИЕ" | "СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ"
+
+<h1_numbered> ::= <number> <dot> <sep> <upper_text>
+
+<heading1> ::= <h1_const> | <h1_numbered>
+<heading2> ::= <number> <dot> <number> <dot> <sep> <text_cap>
+<heading3> ::= <number> <dot> <number> <dot> <number> <dot> <sep> <text_cap>
+
+<style_heading1> ::= "@style:heading1"
+<style_heading2> ::= "@style:heading2"
+<style_heading3> ::= "@style:heading3"
+
+<heading1_item> ::= <heading1> <style_heading1>
+<heading2_item> ::= <heading2> <style_heading2>
+<heading3_item> ::= <heading3> <style_heading3>
+
+
+<style_figure_caption> ::= "@style:figure_caption"
+<style_table_caption> ::= "@style:table_caption"
+<style_figure_paragraph> ::= "@style:figure_paragraph"
+<style_table> ::= "@style:table"
+<figure_caption> ::= "Рисунок" <sep> <number> <sep> <dash> <sep> <text_cap>
+<table_caption> ::= "Таблица" <sep> <number> <sep> <dash> <sep> <text_cap>
+<table> ::= "[TABLE]"
+<figure> ::= "[FIGURE]"
+<figure_paragraph_item> ::= <figure> <style_figure_paragraph>
+<figure_caption_item> ::= <figure_caption> <style_figure_caption>
+<table_caption_item> ::= <table_caption> <style_table_caption>
+<table_item> ::= <table> <style_table>
+
+<figure_caption_follow> ::= <figure_paragraph_item> <figure_caption_item>
+<table_caption_follow> ::= <table_caption_item> <table_item>
+
+<style_table_aftertext> ::= "@style:table_aftertext"
+<table_aftertext_item> ::= <paragraph_text> <style_table_aftertext>
+<table_aftertext_follow> ::= <table_item> <table_aftertext_item>
+
+<validation_start_item> ::= "ВВЕДЕНИЕ" <style_heading1>

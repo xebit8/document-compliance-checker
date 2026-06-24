@@ -1,0 +1,35 @@
+<digit> ::= "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
+<number> ::= <digit> | <digit> <number>
+
+<upper_ru> ::= "А" | "Б" | "В" | "Г" | "Д" | "Е" | "Ё" | "Ж" | "З" | "И" | "Й" | "К" | "Л" | "М" | "Н" | "О" | "П" | "Р" | "С" | "Т" | "У" | "Ф" | "Х" | "Ц" | "Ч" | "Ш" | "Щ" | "Ъ" | "Ы" | "Ь" | "Э" | "Ю" | "Я"
+<upper_en> ::= "A" | "B" | "C" | "D" | "E" | "F" | "G" | "H" | "I" | "J" | "K" | "L" | "M" | "N" | "O" | "P" | "Q" | "R" | "S" | "T" | "U" | "V" | "W" | "X" | "Y" | "Z"
+<lower_ru> ::= "а" | "б" | "в" | "г" | "д" | "е" | "ё" | "ж" | "з" | "и" | "й" | "к" | "л" | "м" | "н" | "о" | "п" | "р" | "с" | "т" | "у" | "ф" | "х" | "ц" | "ч" | "ш" | "щ" | "ъ" | "ы" | "ь" | "э" | "ю" | "я"
+<lower_en> ::= "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j" | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t" | "u" | "v" | "w" | "x" | "y" | "z"
+
+<letter> ::= <upper_ru> | <upper_en> | <lower_ru> | <lower_en>
+<upper_letter> ::= <upper_ru> | <upper_en>
+<sep> ::= " "
+<dot> ::= "."
+
+<word_char> ::= <letter> | <digit> | "-" | "(" | ")" | "«" | "»"
+<word> ::= <word_char> | <word_char> <word>
+<text> ::= <word> | <word> <sep> <text>
+<text_cap> ::= <upper_letter> <text>
+
+<upper_word_char> ::= <upper_letter> | <digit> | "-" | "(" | ")" | "«" | "»"
+<upper_word> ::= <upper_word_char> | <upper_word_char> <upper_word>
+<upper_text> ::= <upper_word> | <upper_word> <sep> <upper_text>
+
+<h1_const> ::= "ВВЕДЕНИЕ" | "ЗАКЛЮЧЕНИЕ" | "СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ"
+<h1_numbered> ::= <number> <dot> <sep> <upper_text>
+
+<heading1> ::= <h1_const> | <h1_numbered>
+<heading2> ::= <number> <dot> <number> <dot> <sep> <text_cap>
+
+<style_heading1> ::= "@style:heading1"
+<style_heading2> ::= "@style:heading2"
+
+<heading1_item> ::= <heading1> <style_heading1>
+<heading2_item> ::= <heading2> <style_heading2>
+
+<validation_start_item> ::= "ВВЕДЕНИЕ" <style_heading1>
